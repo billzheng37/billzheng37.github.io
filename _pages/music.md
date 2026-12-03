@@ -4,8 +4,19 @@ title: "Music"
 author_profile: true
 ---
 
-## Senior Percussion Recital
+## Performance
+
+### Senior Percussion Recital
 
 *Department of Music · Washington and Lee University · March 15, 2026*
 
 [Recording](https://vimeo.com/1153977263) · <a role="link" aria-disabled="true">Recital program (PDF, coming soon)</a>
+
+
+### University Wind Ensemble Winter Concert 2026
+
+*Department of Music · Washington and Lee University · April 6, 2026*
+
+I conduct _Variants on a Shaped Note Tune_ by Johnnie Vinson with the University Wind Ensemble. (Recording starting 13:15)
+
+[Recording](https://vimeo.com/1153987282)
