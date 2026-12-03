@@ -10,7 +10,7 @@ author_profile: true
 
 *Department of Music · Washington and Lee University · March 15, 2026*
 
-[Recording](https://vimeo.com/1153977263) · <a role="link" aria-disabled="true">Recital program (PDF, coming soon)</a>
+[Recording](https://vimeo.com/1153977263) · [Recital program (PDF)]({{ '/files/senior-percussion-recital-program.pdf' | relative_url }})
 
 
 ### University Wind Ensemble Winter Concert 2026
