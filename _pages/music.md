@@ -41,8 +41,16 @@ I conduct Erik Morales's arrangement of the holiday classic _Rudolph the Red-Nos
 
 ### University Wind Ensemble Winter Concert 2025
 
-*Department of Music · Washington and Lee University · April 7, 2026*
+*Department of Music · Washington and Lee University · April 7, 2025*
 
 I conduct the third movement, _The Fiefs of Wembley_, from _Three Ayres from Gloucester_ by Hugh M. Stuart with the University Wind Ensemble (Recording starting 38:35).
 
 [Recording](https://vimeo.com/1045458500?fl=pl&fe=cm#t=38m35s)
+
+### Holiday Pops Concert 2024
+
+*Department of Music · Washington and Lee University · December 3, 2024*
+
+I conduct the third movement, _Old Brenton Carol_, of Robert W. Smith's arrangement of _Holst Winter Suite_ by Gustav Holst with the University Wind Ensemble (Recording starting 1:29:00).
+
+[Recording](https://vimeo.com/1005593316?fl=pl&fe=cm#t=1h29m)
