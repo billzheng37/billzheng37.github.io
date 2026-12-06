@@ -10,6 +10,8 @@ author_profile: true
 
 *Department of Music · Washington and Lee University · March 15, 2026*
 
+My senior recital featuring the drumset concerto of Larry Neeck, several solo percussion pieces on marimba, snare, and tambourine, and a set of jazz standards with a combo. 
+
 [Recording](https://vimeo.com/1153977263) · [Recital program (PDF)]({{ '/files/senior-percussion-recital-program.pdf' | relative_url }})
 
 
