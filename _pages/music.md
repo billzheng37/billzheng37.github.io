@@ -22,3 +22,11 @@ My senior recital featuring the drumset concerto of Larry Neeck, several solo pe
 I conduct _Variants on a Shaped Note Tune_ by Johnnie Vinson with the University Wind Ensemble. (Recording starting 13:15)
 
 [Recording](https://vimeo.com/1153987282)
+
+### Holiday Pops Concert 2025
+
+*Department of Music · Washington and Lee University · December 2, 2025*
+
+I conduct Erik Morales's arrangement of the holiday classic _Rudolph the Red-Nosed Reindeer_ by Johnny Mark with the University Orchestra. (Recording starting 27:00)
+
+[Recording](https://vimeo.com/1115869153)
