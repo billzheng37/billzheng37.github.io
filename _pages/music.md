@@ -38,3 +38,11 @@ I sing the traditional Christmas carol _Lo, How a Rose E'er Blooming_ in an SATB
 I conduct Erik Morales's arrangement of the holiday classic _Rudolph the Red-Nosed Reindeer_ by Johnny Mark with the University Orchestra (Recording starting 27:00).
 
 [Recording](https://vimeo.com/1115869153?fl=pl&fe=cm#t=27m)
+
+### University Wind Ensemble Winter Concert 2025
+
+*Department of Music · Washington and Lee University · April 7, 2026*
+
+I conduct the third movement, _The Fiefs of Wembley_, from _Three Ayres from Gloucester_ by Hugh M. Stuart with the University Wind Ensemble (Recording starting 38:35).
+
+[Recording](https://vimeo.com/1045458500?fl=pl&fe=cm#t=38m35s)
