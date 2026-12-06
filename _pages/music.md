@@ -4,7 +4,7 @@ title: "Music"
 author_profile: true
 ---
 
-## Performance
+## Selected Performance
 
 ### Senior Percussion Recital
 
@@ -19,14 +19,22 @@ My senior recital featuring the drumset concerto of Larry Neeck, several solo pe
 
 *Department of Music · Washington and Lee University · April 6, 2026*
 
-I conduct _Variants on a Shaped Note Tune_ by Johnnie Vinson with the University Wind Ensemble. (Recording starting 13:15)
+I conduct _Variants on a Shaped Note Tune_ by Johnnie Vinson with the University Wind Ensemble (Recording starting 13:15).
 
 [Recording](https://vimeo.com/1153987282?fl=pl&fe=cm#t=13m15s)
+
+### Lessons and Carols 2025
+
+*Department of Music · Washington and Lee University · April 6, 2026*
+
+I sing the traditional Christmas carol _Lo, How a Rose E'er Blooming_ in an SATB quartet with the University Singers (Recording starting 30:40).
+
+[Recording](https://vimeo.com/1115870395?fl=pl&fe=cm#t=30m40s)
 
 ### Holiday Pops Concert 2025
 
 *Department of Music · Washington and Lee University · December 2, 2025*
 
-I conduct Erik Morales's arrangement of the holiday classic _Rudolph the Red-Nosed Reindeer_ by Johnny Mark with the University Orchestra. (Recording starting 27:00)
+I conduct Erik Morales's arrangement of the holiday classic _Rudolph the Red-Nosed Reindeer_ by Johnny Mark with the University Orchestra (Recording starting 27:00).
 
 [Recording](https://vimeo.com/1115869153?fl=pl&fe=cm#t=27m)
