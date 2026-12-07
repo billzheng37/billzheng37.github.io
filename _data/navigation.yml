@@ -3,6 +3,7 @@ main:
   - title: "Research"
     url: /research/
   - title: "CV"
-    url: /cv/
+    url: /files/Zheng_Bill_CV.pdf
+    new_tab: true
   - title: "Music"
     url: /music/
